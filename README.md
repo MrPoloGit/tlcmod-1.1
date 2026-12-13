@@ -1,4 +1,4 @@
-# tlcmod 1.1 (Terraria Legacy Content Mod for Terraria 1.1)
+# tlcmod 1.1
 
 Adds content for legecy console, mobile, etc. versions of Terraria.
 
