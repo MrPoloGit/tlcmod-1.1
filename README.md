@@ -11,5 +11,5 @@ Sprite and code status for each category is tracked in the README inside its fol
 - [Item](Item/README.md)
 - [NPC](NPC/README.md)
 - [Projectile](Projectile/README.md)
-- [Tile](Tile/README.md)
+- [Tile](Tile/README.md) (1.2 banners)
 - [Global](Global/README.md) (1.2 structures)
