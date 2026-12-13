@@ -7,7 +7,7 @@
 | Arch Demon Head                    | ✅     |
 | Arch Demon Wings                   | ✅     |
 | Dragon Hornet Head                 | ✅     |
-| Dragon Skull Body                  | ✅     |
+| Dragon Skull Body                  | ❌     |
 | Dragon Snatcher 1                  | ✅     |
 | Dragon Snatcher 2                  | ✅     |
 | Ocram Phase                        | ✅     |
@@ -28,3 +28,11 @@
 | Turkor the Ungrateful Feather      | ✅     |
 | Turkor the Ungrateful Meat         | ✅     |
 | Turkor the Ungrateful Neck         | ✅     |
+| Orca Gore 1                        | ✅     |
+| Orca Gore 2                        | ✅     |
+| Orca Gore 3                        | ✅     |
+| Orca Gore 4                        | ✅     |
+| Sparkly Wings Flying               | ✅     |
+| Vampire Miner Gore 1               | ✅     |
+| Vampire Miner Gore 2               | ✅     |
+| Vampire Miner Gore 3               | ✅     |

@@ -1,7 +1,7 @@
 public void Effects(Player player) {
-    player.magicDamage += (int)(player.rangedCrit * 0.05f);
-    player.manaCost -= 0.10f;
-    player.magicCrit += (int)(player.rangedCrit * 0.1f);
+    player.magicDamage += 0.05f;
+    player.magicCrit += 10;
+    player.manaCost -= 0.1f;
 }
 
 public void SetBonus(Player player) {

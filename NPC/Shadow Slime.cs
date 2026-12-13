@@ -1,21 +1,7 @@
-// public bool SpawnNPC(int x, int y, int playerID)
-// {
-//     Player player = Main.player[playerID];
-
-//     if (player.zoneEvil) // corruption biome
-//     {
-//         if (y < Main.rockLayer - 10 &&
-//             y > (int)(Main.topWorld + 100f) &&
-//             !Main.dayTime &&
-//             !Main.player[playerID].zoneMeteor &&
-//             Main.rand.Next(40) == 0)
-//         {
-//             return true;
-//         }
-//     }
-
-//     return false;
-// }
+public static bool SpawnNPC(int x, int y, int playerID)
+{
+    return Main.hardMode && Main.tile[x, y].active && (Main.tile[x, y].type == 22 || Main.tile[x, y].type == 23 || Main.tile[x, y].type == 25 || Main.tile[x, y].type == 112) && Main.rand.Next(9) == 0;
+}
 
 public void NPCLoot()
 {

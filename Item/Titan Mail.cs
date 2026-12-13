@@ -1,11 +1,12 @@
 public void Effects(Player player) {
-    player.rangedDamage += (int)(player.rangedCrit * 0.05f);
-    // 5% chance to not consume ammo
-    player.rangedCrit += (int)(player.rangedCrit * 0.1f);
+    player.rangedDamage += 0.05f;
+    player.rangedCrit += 10;
 }
 
 public void SetBonus(Player player) {
-	player.setBonus = "28% chance to not consume ammo";
-    // 28% chance to not consume ammo
+	player.setBonus = "40% chance to not consume ammo";
+    // Approximate: ammoCost80 and ammoCost75 together give about 40% ammo save.
+    player.ammoCost80 = true;
+    player.ammoCost75 = true;
     player.ShadowAura = true;
 }

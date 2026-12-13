@@ -1,13 +1,7 @@
-// public bool SpawnNPC(int x, int y, int playerID)
-// {
-//     Player player = Main.player[playerID];
-
-//     return Main.hardMode &&
-//         //    player.zoneDesert &&     // not sure how
-//            Main.player[playerID].zoneEvil &&
-//            !Main.player[playerID].zoneMeteor &&
-//            Main.rand.Next(7) == 0;
-// }
+public static bool SpawnNPC(int x, int y, int playerID)
+{
+    return Main.hardMode && Main.tile[x, y].active && (Main.tile[x, y].type == 112) && Main.rand.Next(4) == 0;
+}
 
 public void NPCLoot()
 {

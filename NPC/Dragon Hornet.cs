@@ -1,11 +1,7 @@
-// public bool SpawnNPC(int x, int y, int playerID)
-// {
-//     if (y > Main.rockLayer && y < Main.maxTilesY - 200 && Main.jungleTiles > 50 && !Main.player[playerID].zoneDungeon && Main.rand.Next(14) == 0)
-//     {
-//         return true;
-//     }
-//     else return false;
-// }
+public static bool SpawnNPC(int x, int y, int playerID)
+{
+    return Main.tile[x, y].active && (Main.tile[x, y].type == 60) && y > (Main.worldSurface + Main.rockLayer) / 2 && Main.rand.Next(3) == 0;
+}
 
 // Temp ai from corrupted hornet from Avalon, will need to be tweaked
 public void AI()

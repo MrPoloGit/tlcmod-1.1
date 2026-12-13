@@ -1,5 +1,7 @@
 # Item
 
+> **Ancient armor pieces are incomplete.** Their sprites are still missing and they have no code yet. Ancient Tizona and Ancient Tonbogiri are complete.
+
 | Item                             | Sprite | Code |
 |----------------------------------|--------|------|
 | Sharanga                         | ✅     | ✅   |
@@ -39,7 +41,7 @@
 | Spectral Subligar                | ✅     | ✅   |
 | Spectral Subligar Legs           | ✅     | ✅   |
 | Ancient Titan Helmet             | ✅     | ❌   |
-| Ancient Titan Helmet Head        | ✅     | ❌   |
+| Ancient Titan Helmet Head        | ❌     | ❌   |
 | Ancient Titan Mail               | ✅     | ❌   |
 | Ancient Titan Mail Arms          | ❌     | ❌   |
 | Ancient Titan Mail Body          | ❌     | ❌   |
@@ -58,7 +60,7 @@
 | Music Box Snow                   | ✅     | ❌   |
 | Music Box Spare                  | ✅     | ❌   |
 | Music Box Tutorial               | ✅     | ❌   |
-| Sparkly Wings                    | ✅     | ❌   |
+| Sparkly Wings                    | ✅     | ✅   |
 | Sparkly Wings Flying             | ✅     | ❌   |
 | Fabulous Ribbon                  | ✅     | ✅   |
 | Fabulous Ribbon Head             | ✅     | ✅   |
@@ -88,7 +90,7 @@
 | Horned God Robe Body             | ✅     | ✅   |
 | Horned God Boots                 | ✅     | ✅   |
 | Horned God Boots Legs            | ✅     | ✅   |
-| Ocram Mask                       | ❌     | ❌   |
+| Ocram Mask (1.2)                 | ❌     | ❌   |
 | Plumber's Hat                    | ✅     | ✅   |
 | Plumber's Hat Head               | ✅     | ✅   |
 | Plumber's Shirt                  | ✅     | ✅   |
@@ -97,54 +99,54 @@
 | Plumber's Pants                  | ✅     | ✅   |
 | Plumber's Pants Legs             | ✅     | ✅   |
 | Vial of Blood                    | ✅     | ❌   |
-| Cabbage                          | ✅     | ❌   |
-| Petri Dish                       | ✅     | ❌   |
-| Beeswax                          | ✅     | ❌   |
-| Wolf Fang                        | ✅     | ❌   |
-| Brain                            | ✅     | ❌   |
+| Cabbage                          | ❌     | ❌   |
+| Petri Dish                       | ✅     | ✅   |
+| Beeswax                          | ✅     | ✅   |
+| Wolf Fang                        | ✅     | ✅   |
+| Brain                            | ✅     | ✅   |
 | Soul of Blight                   | ✅     | ✅   |
-| Suspicious Looking Skull         | ✅     | ❌   |
-| Egg Cannon                       | ✅     | ❌   |
-| Heart Arrow                      | ✅     | ❌   |
+| Suspicious Looking Skull         | ✅     | ✅   |
+| Egg Cannon                       | ❌     | ❌   |
+| Heart Arrow                      | ❌     | ❌   |
 | Holy Hand Grenade                | ✅     | ❌   |
 | Roman Candle                     | ✅     | ❌   |
-| Zapinator                        | ✅     | ❌   |
+| Zapinator                        | ❌     | ❌   |
 | Valentine Ring                   | ✅     | ✅   |
-| Boots of Ostara                  | ✅     | ❌   |
+| Boots of Ostara                  | ❌     | ❌   |
 | Boots of Ostara Legs             | ✅     | ❌   |
 | Festive Top Hat                  | ✅     | ❌   |
-| Festive Top Hat Head             | ✅     | ❌   |
+| Festive Top Hat Head             | ❌     | ❌   |
 | Alphine Hat                      | ✅     | ❌   |
-| Alphine Hat Head                 | ❌     | ❌   |
+| Alphine Hat Head                 | ✅     | ❌   |
 | Lederweste                       | ✅     | ❌   |
 | Lederweste Arms                  | ✅     | ❌   |
 | Lederweste Body                  | ✅     | ❌   |
 | Lederhosen                       | ✅     | ❌   |
 | Lederhosen Legs                  | ✅     | ❌   |
 | Oktober Locks                    | ✅     | ❌   |
-| Oktober Locks Head               | ❌     | ❌   |
+| Oktober Locks Head               | ✅     | ❌   |
 | Dirndl Blouse                    | ✅     | ❌   |
 | Dirndl Blouse Arms               | ✅     | ❌   |
 | Dirndl Blouse Body               | ✅     | ❌   |
 | Dirndl Skirt                     | ✅     | ❌   |
 | Dirndl Skirt Legs                | ✅     | ❌   |
-| Broken Heart Crytal              | ✅     | ❌   |
+| Broken Heart Crystal             | ✅     | ❌   |
 | Holiday Bauble                   | ✅     | ❌   |
 | Old Walking Stick                | ✅     | ❌   |
-| Turkey Feather                   | ✅     | ❌   |
-| Suspicious Apple                 | ✅     | ❌   |
+| Turkey Feather                   | ❌     | ❌   |
+| Suspicious Apple                 | ❌     | ❌   |
 | Cursed Stuffing                  | ✅     | ❌   |
 | Horn o' Plenty                   | ✅     | ✅   |
 | Purple Thread                    | ❌     | ❌   |
-| Strange Looking Tombstone        | ✅     | ❌   |
+| Strange Looking Tombstone        | ❌     | ❌   |
 | Wiesnbrau                        | ✅     | ❌   |
-| Rainbow Piece                    | ✅     | ❌   |
-| Pot o' Gold                      | ✅     | ❌   |
+| Rainbow Piece                    | ❌     | ❌   |
+| Pot o' Gold                      | ❌     | ❌   |
 | Amazon Package                   | ❌     | ❌   |
 | Beer Boot                        | ✅     | ❌   |
 | Shiny Black Slab                 | ✅     | ❌   |
 | Golden Seaweed                   | ✅     | ❌   |
-| Cane                             | ✅     | ❌   |
+| Cane                             | ❌     | ❌   |
 | Ocram Trophy                     | ✅     | ❌   |
 | Albino Antlion Banner            | ✅     | ❌   |
 | Arch Demon Banner                | ✅     | ❌   |
@@ -154,7 +156,7 @@
 | Orca Banner                      | ✅     | ❌   |
 | Shadow Hammer Banner             | ✅     | ❌   |
 | Shadow Mummy Banner              | ✅     | ❌   |
-| Slime Banner                     | ✅     | ❌   |
+| Slime Banner                     | ❌     | ❌   |
 | Spectral Elemental Banner        | ✅     | ❌   |
 | Spectral Gastropod Banner        | ✅     | ❌   |
 | Vampire Miner Banner             | ✅     | ❌   |

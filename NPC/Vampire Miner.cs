@@ -1,15 +1,11 @@
-// public bool SpawnNPC(int x, int y, int playerID)
-// {
-//     Player player = Main.player[playerID];
+public static bool SpawnNPC(int x, int y, int playerID)
+{
+    Player p = Main.player[playerID];
+    return y > Main.rockLayer && y < Main.maxTilesY - 190 &&
+           !p.zoneDungeon && !p.zoneEvil && !p.zoneHoly && !p.zoneJungle && !p.zoneMeteor &&
+           Main.rand.Next(30) == 0;
+}
 
-//     // Still need to fix the position
-//     return !Main.player[playerID].zoneDungeon &&
-//            !Main.player[playerID].zoneEvil &&
-//            !Main.player[playerID].zoneHoly &&
-//            !Main.player[playerID].zoneJungle &&
-//            !Main.player[playerID].zoneMeteor &&
-//            Main.rand.Next(14) == 0;
-// }
 // public void UpdateNPC(int i)
 // {
 //     // Need to add light to the vampire miner
